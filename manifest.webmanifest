@@ -2,7 +2,7 @@
   "name": "NutriTrack Pro",
   "short_name": "NutriTrack",
   "description": "Nutrition, peptides, supplements and progress tracking.",
-  "start_url": "./  "start_url": "./",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
@@ -37,7 +37,7 @@
   "shortcuts": [
     {
       "name": "Peptides",
-      "url": "./NutriTrack-multiuser.html#peptides",
+      "url": "./#peptides",
       "icons": [
         {
           "src": "icon-192.png",
@@ -47,7 +47,7 @@
     },
     {
       "name": "Diary",
-      "url": "./NutriTrack-multiuser.html#diary",
+      "url": "./#diary",
       "icons": [
         {
           "src": "icon-192.png",
