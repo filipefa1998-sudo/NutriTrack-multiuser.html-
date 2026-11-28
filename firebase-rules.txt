@@ -1,10 +1,12 @@
-Paste these in the Firebase console. They make sure each signed-in person can only read and write their own data.
+Paste these in the Firebase console (project nutritrack-2fdfb), then click Publish.
+They let each signed-in account read and write only its own data, including the
+new per-person records and the Mālohi workouts.
 
 ──────── Firestore › Rules ────────
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    match /users/{uid} {
+    match /users/{uid}/{document=**} {
       allow read, write: if request.auth != null && request.auth.uid == uid;
     }
     match /{document=**} {
@@ -28,6 +30,3 @@ service firebase.storage {
     }
   }
 }
-
-──────── Authentication › Settings › Authorized domains ────────
-Add the domain you host NutriTrack on (and remove any you don't use).
