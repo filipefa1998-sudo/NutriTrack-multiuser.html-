@@ -2,7 +2,7 @@
   "name": "NutriTrack Pro",
   "short_name": "NutriTrack",
   "description": "Nutrition, peptides, supplements and progress tracking.",
-  "start_url": "./",/NutriTrack-multiuser.html",
+  "start_url": "./  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
